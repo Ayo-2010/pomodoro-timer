@@ -2,6 +2,14 @@
 
 A focus timer built around the pomodoro technique.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - 25 minute focus sessions with 5 minute and 15 minute breaks
